@@ -6,22 +6,28 @@ A full-stack B2B Sales CRM web application built on the **MERN stack** (**MongoD
 
 ## Screenshots
 
-<!-- Drag and drop your application screenshots below -->
-
 ### Login & Registration
-<!-- Drop screenshot here -->
+<img width="1917" height="783" alt="image" src="https://github.com/user-attachments/assets/7b60ee05-652d-4799-b887-0101d51adf74" />
+
 
 ### Analytics Dashboard & AI Pipeline Insights
-<!-- Drop screenshot here -->
+<img width="1918" height="865" alt="image" src="https://github.com/user-attachments/assets/2ac5417b-8657-4ff4-b4ec-79cae7b2d939" />
+
 
 ### Leads Management & AI Detail Drawer
-<!-- Drop screenshot here -->
+<img width="1918" height="789" alt="image" src="https://github.com/user-attachments/assets/8ecd6bab-d54e-4d5e-8f32-8beacab8fbdd" />
+
 
 ### Drag-and-Drop Sales Pipeline (Kanban)
-<!-- Drop screenshot here -->
+<img width="1918" height="768" alt="image" src="https://github.com/user-attachments/assets/d7093dd1-3755-4538-a15e-281be0a73ec6" />
+
 
 ### Contacts, Notes & Follow-Up Tasks
-<!-- Drop screenshot here -->
+<img width="1915" height="789" alt="image" src="https://github.com/user-attachments/assets/ad08fa95-53b1-4c8b-8078-92882482281c" />
+<img width="1905" height="778" alt="image" src="https://github.com/user-attachments/assets/972d8b1f-cd2b-4363-8053-dc136902ca29" />
+<img width="1918" height="790" alt="image" src="https://github.com/user-attachments/assets/a539a000-6e69-4788-b277-1bcfca8da3f9" />
+<img width="1912" height="789" alt="image" src="https://github.com/user-attachments/assets/51e191da-a86c-40ac-a420-4d8bb638ee08" />
+
 
 ---
 
